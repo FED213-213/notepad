@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+
+  <!-- Back orange-gold edge -->
+  <path d="M18 16 C15.8 16 14 17.8 14 20 L14 102 C14 104.2 15.8 106 18 106 L100 106 C102.2 106 104 104.2 104 102 L104 98 L20 98 L20 16 Z" fill="#D98A2B"/>
+  
+  <!-- Middle stacked pages shadow -->
+  <path d="M18 16 L18 101 C18 102.7 19.3 104 21 104 L102 104 C103.7 104 105 102.7 105 101 L105 94 L22 94 L22 16 Z" fill="#C9B024"/>
+  
+  <!-- Shadow under curl -->
+  <path d="M20 90 Q62 93 106 94 L104 98 Q62 96 20 94 Z" fill="#B59B1B" opacity="0.65"/>
+
+  <!-- Main top yellow sticky note -->
+  <path d="M21 14 H101 C103.2 14 105 15.8 105 18 V82 C105 88 106.5 92 108 95 C80 94 45 92.5 20 91 C18.5 87 18 82 18 76 V17 C18 15.3 19.3 14 21 14 Z" fill="#F7E24B"/>
+
+  <!-- Crisp note lines for small 16x16 readability -->
+  <path d="M36 38 H86 M36 56 H74" stroke="#4A4528" stroke-width="7" stroke-linecap="round"/>
+</svg>
