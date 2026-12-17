@@ -71,6 +71,11 @@ background-color: #f8f9fa;
     list-style: none;
     font-size: 17px;
     font-weight: var(--font-weight);
+    overflow-wrap: anywhere;
+}
+.accordion summary ~ p{
+
+    overflow-wrap: anywhere;
 }
 main{
     padding: 20px;
