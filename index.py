@@ -1,0 +1,1 @@
+emma = input('this is a game: ')

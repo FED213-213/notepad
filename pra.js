@@ -2,7 +2,10 @@ const input = document.querySelector('#input')
 const button = document.querySelector('.button')
 const display = document.querySelector('.contain-list')
 
+
+
 let array = JSON.parse(localStorage.getItem('pad'));
+
 
 if (JSON.parse(localStorage.getItem('pad')) === null ){
 array = [];
@@ -11,40 +14,46 @@ else{
 array = JSON.parse(localStorage.getItem('pad'))
 };
 
-localStorage.setItem('pad', JSON.stringify(array))
 
+function current (lastchild){
+    const s = document.createElement("p")
+    s.className = "content"
+    s.textContent = lastchild
+    
+    display.appendChild(s)
+
+};
 
 button.addEventListener('click', function(){
 let data = input.value
 
+if (input.value === "")
+{
+
+}else{
 array.push(data)
 
-localStorage.setItem('pad', JSON.stringify(array));
-JSON.parse(localStorage.getItem('pad'));
+let lastchild = array[array.length - 1];
 
-
-array.filter(Boolean).forEach(child => {
-    const p = document.createElement("p")
-    p.className = "p"
-    p.textContent = child
-    
-    display.appendChild(p)
-});
+current(lastchild);
+}
 
 input.value = '';
-
 console.log(array)
+
+let history = array;
+localStorage.setItem('pad', JSON.stringify(history));
+
 });
 
-localStorage.setItem('pad', JSON.stringify(array))
-JSON.parse(localStorage.getItem('pad'));
+JSON.parse(localStorage.getItem('pad'))
 
 array.filter(Boolean).forEach(child => {
     const p = document.createElement("p")
-    p.className = "p"
+    p.className = "content"
     p.textContent = child
     
     display.appendChild(p)
 });
 
-console.log(array)
+
